@@ -1,0 +1,33 @@
+{
+ "n": 3242,
+ "name": "Bookbinding Stock Keeper",
+ "function": "tracks cotton paper sheet stock cover, reorder point and order size for a bookbinding workshop",
+ "palette": "#fbbf24",
+ "layout": "split",
+ "port": 32420,
+ "defaults": [
+  40.0,
+  6.0,
+  2.0,
+  1.0
+ ],
+ "result": [
+  6.67,
+  18.0,
+  2.0,
+  43.2
+ ],
+ "inputs": [
+  "Current stock (sheets)",
+  "Use per week",
+  "Supplier lead time (weeks)",
+  "Safety cover (weeks)"
+ ],
+ "outputs": [
+  "Weeks of cover",
+  "Reorder point",
+  "Suggested order (sheets)",
+  "Stock value at risk"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 28 #fbbf2445 16 28 16 18 20 V96 #fbbf2430 92 46 92 60 102 #fbbf2474 92 90 92 102 96 V20 #fbbf2492 16 75 16 60 28Z\" fill=\"#fbbf24\"/></svg>"
+}
